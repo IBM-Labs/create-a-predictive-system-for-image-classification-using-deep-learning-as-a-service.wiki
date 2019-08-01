@@ -9,7 +9,7 @@ Computer vision, Artificial Intelligence, Deep Learning
 
 # Introduction
 
-Computer vision usability is on the rise these days and there could be scenarios where a machine has to classify images based on their class to aid the decision making process. In this pattern, we will demonstrate a methodology to do multi class classification (with 3 classes) using Watson Studio & DLAAS. We will be using yoga postures data to identify the class given an image. This methodology can be applied to any domain and dataset which requires multiple classes of images to be classified accurately which can be extended for further analysis. Some of the advantages of computer vision are reliability, accuracy, cost reduction, wide range of use and simpler processes.
+Computer vision usability is on the rise these days and there could be scenarios where a machine has to classify images based on their class to aid the decision making process. In this pattern, we will demonstrate a methodology to do multi class classification (with 3 classes) using Watson Studio & DLAAS. We will be using yoga postures data to identify the class given an image. This methodology can be applied to any domain and dataset which requires multiple classes of images to be classified accurately which can be extended for further analysis. Some of the advantages of computer vision are reliability, accuracy, cost reduction & wide range of applicability.
 
 # Authors
 
@@ -80,7 +80,7 @@ Analyze the results for further processing to generate recommendations or taking
 
 Computer vision is one of the buzz words in the recent times due to its wider applicability like autonomous vehicles, crowd analytics, analyze and classify medical images, recognize faces & objects as part of authentication & security to name a few. The process to enabling the computer to `see` the images is actually hard due to number of samples required for training & computational resources to support it. Computers can see what we like it to see & interpret unlike humans who can see & interpret different things simultaneously. But after it is trained, the computer can perform better than humans in some of image classifications like radiology images. In this pattern, we have tried to process images in the same way the human brain does using deep learning framework Tensorflow & IBM technologies stack by teaching and learning. Images were given labels and through models, computers have started classifying the images by those labels.
 
-Our aim is to enable the reader to demonstrate the methodologies to create & deploy models which can be part of end to end solution. 
+Our aim is to enable the reader to demonstrate the methodologies to create & deploy state of the art models which can be part of end to end solution. 
 
 View the entire [Create a predictive system for image classification using deep learning as a service](https://github.com/IBM/create-a-predictive-system-for-image-classification-using-deep-learning-as-a-service/blob/master/README.md) pattern, including demos, code and more. 
 
